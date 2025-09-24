@@ -61,7 +61,7 @@
 
 ✔️ Microsoft Certified: Azure AI Fundamentals    
 ✔️ GitHub Copilot Fundamentals (AI-Powered Development)  
-✔️ IBM’s Artificial Intelligence Essentials V2
+✔️ IBM’s Artificial Intelligence Essentials V2   
 ⏳ Snowflake SnowPro Core (In Progress)
 
 ---
