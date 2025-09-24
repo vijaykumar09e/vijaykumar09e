@@ -1,7 +1,3 @@
-<!-- Banner Image -->
-<p align="center">
-  <img src="https://github.com/your-username/your-repo/assets/banner.png" alt="BI Architect Banner" width="100%" />
-</p>
 
 <h1 align="center">👋 Hi, I'm Vijay Kumar | BI Architect</h1>
 <p align="center">
