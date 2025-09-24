@@ -59,9 +59,10 @@
 
 ## 🏆 Certifications
 
-✔️ Microsoft Certified: Data Analyst Associate  
-✔️ Snowflake SnowPro Core  
-✔️ Tableau Desktop Specialist  
+✔️ Microsoft Certified: Azure AI Fundamentals    
+✔️ GitHub Copilot Fundamentals (AI-Powered Development)  
+✔️ IBM’s Artificial Intelligence Essentials V2
+⏳ Snowflake SnowPro Core (In Progress)
 
 ---
 
