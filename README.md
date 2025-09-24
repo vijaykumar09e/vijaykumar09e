@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 🔹 **8+ years** of experience delivering end-to-end Business Intelligence solutions across **sales, marketing, operations, and finance** domains.  
-🔹 Expert in **Tableau, Power BI, Snowflake, Azure SQL, AWS RDS**, and **ETL workflows** using Azure Data Factory & SSIS.  
+🔹 Expert in **Tableau, Power BI, Salesforce, Google Analytics, Snowflake, Azure SQL, AWS RDS**, and **ETL workflows** using Azure Data Factory & SSIS.  
 🔹 Skilled in **data visualization, dashboard performance tuning, automation (CI/CD)**, and **data storytelling**.  
 🔹 Passionate about mentoring, standardizing BI practices, and enabling **data-driven decision-making** at scale.  
 
@@ -24,6 +24,8 @@
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black" />
   <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=Snowflake&logoColor=white" />
+  <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=Salesforce&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=google-analytics&logoColor=white" />
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=Microsoft-Azure&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
@@ -70,8 +72,8 @@
 ## 📫 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vijaykumar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:vijaykumar.mlengineer@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/vijaykre-dataviz/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:vijaykre.analyst@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://your-portfolio-site.com"><img src="https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=firefox&logoColor=white" /></a>
 </p>
 
