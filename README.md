@@ -7,7 +7,7 @@
 ---
 
 ## 🚀 About Me
-🔹 **8+ years** of experience delivering end-to-end Business Intelligence solutions across **sales, marketing, operations, and finance** domains.  
+🔹 **9+ years** of experience delivering end-to-end Business Intelligence solutions across **sales, marketing, operations, and finance** domains.  
 🔹 Expert in **Tableau, Power BI, Salesforce, Google Analytics, Snowflake, Azure SQL, AWS RDS**, and **ETL workflows** using Azure Data Factory & SSIS.  
 🔹 Skilled in **data visualization, dashboard performance tuning, automation (CI/CD)**, and **data storytelling**.  
 🔹 Passionate about mentoring, standardizing BI practices, and enabling **data-driven decision-making** at scale.  
